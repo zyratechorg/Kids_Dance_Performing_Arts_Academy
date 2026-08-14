@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="View the full classes catalog for kids dance, music, and theatre at Aura Academy. Filtering options for age groups and training difficulties.">
+  <meta name="keywords" content="performing arts programs, kids ballet class, child drama training, music classes kids">
+  <meta name="author" content="Aura Academy">
+  <meta property="og:title" content="Aura Academy - Class Directory & Programs">
+  <meta property="og:description"
+    content="Filter and select the ideal dance, music, or acting training program for children ages 4 to 16.">
+  <meta property="og:image" content="assets/images/dance/ballet.jpg">
+
+  <title>Aura Academy - Class Directory & Programs</title>
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+
+  <!-- Early Theme Toggler script -->
+  <script src="assets/js/theme-toggle.js"></script>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%236D28D9' d='M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.829l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828l.645-1.937zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 2.31 5.252l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732l.258-.774z'/></svg>">
+</head>
+
+<body>
+
+  <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+
+  <!-- Header Navigation -->
+  <header>
+    <nav class="navbar navbar-expand-xl navbar-custom fixed-top" role="navigation" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><i
+            class="bi bi-stars text-primary"></i> AURA <span>ACADEMY</span></a>
+
+        <div class="d-flex align-items-center gap-2 order-xl-last">
+          <button class="theme-toggle-btn d-none d-xl-flex" aria-label="Toggle dark/light theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="rtl-toggle-btn d-none d-xl-flex" aria-label="Toggle RTL layout">RTL</button>
+          <a href="signup.html" class="btn btn-custom btn-custom-primary d-none d-xl-inline-flex">Sign Up</a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigationMenu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0 align-items-xl-center">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">Home</a>
+              <ul class="dropdown-menu dropdown-menu-custom" aria-labelledby="homeDropdown">
+                <li><a class="dropdown-item dropdown-item-custom" href="index.html">Home 1 (Cinematic)</a></li>
+                <li><a class="dropdown-item dropdown-item-custom" href="home-2.html">Home 2 (Academy)</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link active" href="programs.html">Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="music.html">Music</a></li>
+            <li class="nav-item"><a class="nav-link" href="instructors.html">Instructors</a></li>
+            <li class="nav-item"><a class="nav-link" href="performances.html">Performances</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+            <!-- Mobile-only controls (Theme, RTL, Signup) inside menu -->
+            <li class="nav-item d-xl-none mt-3 pt-3 border-top border-secondary border-opacity-10">
+              <div class="d-flex gap-2">
+                <button class="theme-toggle-btn btn btn-custom btn-custom-outline w-50 py-2 justify-content-center"
+                  aria-label="Toggle dark/light theme">
+                  <i class="bi bi-moon-stars-fill me-2"></i> Theme
+                </button>
+                <button class="rtl-toggle-btn btn btn-custom btn-custom-outline w-50 py-2 justify-content-center"
+                  aria-label="Toggle RTL layout">RTL</button>
+              </div>
+            </li>
+            <li class="nav-item d-xl-none mt-2">
+              <a href="signup.html" class="btn btn-custom btn-custom-primary w-100 py-2">Sign Up</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" style="padding-top: 80px;">
+
+    <!-- Programs Hero -->
+    <section class="py-5 text-center"
+      style="background: linear-gradient(135deg, rgba(109, 40, 217, 0.05) 0%, rgba(236, 72, 153, 0.05) 100%);">
+      <div class="container py-3">
+        <h1 class="display-4 text-dark font-weight-bold">Academy Class Directory</h1>
+        <p class="lead text-muted mx-auto" style="max-width: 650px;">Find the perfect class based on your child's age
+          group and interests. We offer multiple difficulty levels from foundation to pre-professional stage ensembles.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filters and Classes Grid -->
+    <section class="py-5 bg-white">
+      <div class="container">
+
+        <!-- Category Filters -->
+        <div class="gallery-filters">
+          <button class="filter-btn active" data-filter="all">All Disciplines</button>
+          <button class="filter-btn" data-filter="dance">Dance Classes</button>
+          <button class="filter-btn" data-filter="drama">Drama & Theater</button>
+          <button class="filter-btn" data-filter="music">Music Programs</button>
+        </div>
+
+        <!-- Directory Grid -->
+        <div class="row g-4">
+
+          <!-- Ballet Class Card -->
+          <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="dance">
+            <div class="program-card">
+              <div class="program-card-img">
+                <img src="assets/images/dance/ballet.jpg" alt="Ballet Dance Class" loading="lazy">
+                <span class="program-badge">Ballet</span>
+              </div>
+              <div class="program-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="age-badge">Ages 4-6</span>
+                  <span class="badge bg-light text-dark border">Beginner</span>
+                </div>
+                <h4 class="program-card-title text-dark">Pre-Primary Ballet</h4>
+                <div class="program-meta">
+                  <span><i class="bi bi-clock"></i> 45 mins</span>
+                  <span><i class="bi bi-calendar-event"></i> 2x / week</span>
+                  <span><i class="bi bi-person-workspace"></i> Clara Vance</span>
+                </div>
+                <p class="text-sm">Introduction to posture, simple balance exercises, coordination, and pre-primary
+                  ballet
+                  fundamentals.</p>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="text-xs text-muted d-block">Monthly Fee</span>
+                    <strong class="text-primary">$95</strong>
+                  </div>
+                  <a href="program-details.html?type=ballet" class="btn btn-sm btn-custom btn-custom-primary">Enroll
+                    Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hip Hop Street beats -->
+          <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="dance">
+            <div class="program-card">
+              <div class="program-card-img">
+                <img src="assets/images/dance/hiphop.jpg" alt="Hip Hop street beats" loading="lazy">
+                <span class="program-badge">Hip Hop</span>
+              </div>
+              <div class="program-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="age-badge">Ages 7-12</span>
+                  <span class="badge bg-light text-dark border">Intermediate</span>
+                </div>
+                <h4 class="program-card-title text-dark">Hip-Hop Street Beats</h4>
+                <div class="program-meta">
+                  <span><i class="bi bi-clock"></i> 60 mins</span>
+                  <span><i class="bi bi-calendar-event"></i> 2x / week</span>
+                  <span><i class="bi bi-person-workspace"></i> Marcus Cole</span>
+                </div>
+                <p class="text-sm">Rhythm styles, isolation patterns, floor drops, breaking fundamentals, and group
+                  battle confidence.</p>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="text-xs text-muted d-block">Monthly Fee</span>
+                    <strong class="text-primary">$110</strong>
+                  </div>
+                  <a href="program-details.html?type=hiphop" class="btn btn-sm btn-custom btn-custom-primary">Enroll
+                    Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Western Jazz -->
+          <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="dance">
+            <div class="program-card">
+              <div class="program-card-img">
+                <img src="assets/images/dance/western.jpg" alt="Western pop dance" loading="lazy">
+                <span class="program-badge">Jazz / Pop</span>
+              </div>
+              <div class="program-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="age-badge">Ages 8-16</span>
+                  <span class="badge bg-light text-dark border">Intermediate</span>
+                </div>
+                <h4 class="program-card-title text-dark">Western Jazz Pop</h4>
+                <div class="program-meta">
+                  <span><i class="bi bi-clock"></i> 60 mins</span>
+                  <span><i class="bi bi-calendar-event"></i> 1x / week</span>
+                  <span><i class="bi bi-person-workspace"></i> Julian Brooks</span>
+                </div>
+                <p class="text-sm">Modern commercial dance styling, leaps, kicks, pop routines choreography, and stage
+                  coordination.</p>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="text-xs text-muted d-block">Monthly Fee</span>
+                    <strong class="text-primary">$85</strong>
+                  </div>
+                  <a href="program-details.html?type=western" class="btn btn-sm btn-custom btn-custom-primary">Enroll
+                    Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Drama Acting -->
+          <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="drama" id="drama">
+            <div class="program-card">
+              <div class="program-card-img">
+                <img src="assets/images/drama/drama.jpg" alt="Kids acting classes" loading="lazy">
+                <span class="program-badge">Acting</span>
+              </div>
+              <div class="program-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="age-badge">Ages 6-16</span>
+                  <span class="badge bg-light text-dark border">Beginner</span>
+                </div>
+                <h4 class="program-card-title text-dark">Drama & Improvisation</h4>
+                <div class="program-meta">
+                  <span><i class="bi bi-clock"></i> 60 mins</span>
+                  <span><i class="bi bi-calendar-event"></i> 1x / week</span>
+                  <span><i class="bi bi-person-workspace"></i> Helena Croft</span>
+                </div>
+                <p class="text-sm">Confidence games, roleplaying simulations, vocal projection, body language
+                  expression, and storytelling.</p>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="text-xs text-muted d-block">Monthly Fee</span>
+                    <strong class="text-primary">$85</strong>
+                  </div>
+                  <a href="program-details.html?type=drama" class="btn btn-sm btn-custom btn-custom-primary">Enroll
+                    Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Music Vocal -->
+          <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="music">
+            <div class="program-card">
+              <div class="program-card-img">
+                <img src="assets/images/music/vocals.jpg" alt="Voice training class" loading="lazy">
+                <span class="program-badge">vocals</span>
+              </div>
+              <div class="program-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="age-badge">Ages 5-16</span>
+                  <span class="badge bg-light text-dark border">All Levels</span>
+                </div>
+                <h4 class="program-card-title text-dark">Choral & Solo Vocals</h4>
+                <div class="program-meta">
+                  <span><i class="bi bi-clock"></i> 45 mins</span>
+                  <span><i class="bi bi-calendar-event"></i> 1x / week</span>
+                  <span><i class="bi bi-person-workspace"></i> Helena Croft</span>
+                </div>
+                <p class="text-sm">Breath control techniques, key scaling, vocal range extension, choir performance, and
+                  solo projects.</p>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="text-xs text-muted d-block">Monthly Fee</span>
+                    <strong class="text-primary">$80</strong>
+                  </div>
+                  <a href="music.html#vocals" class="btn btn-sm btn-custom btn-custom-primary">Enroll Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Piano Instruments -->
+          <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="music">
+            <div class="program-card">
+              <div class="program-card-img">
+                <img src="assets/images/music/instruments.jpg" alt="Kids piano keys" loading="lazy">
+                <span class="program-badge">Instruments</span>
+              </div>
+              <div class="program-card-body">
+                <div class="d-flex gap-2 mb-2">
+                  <span class="age-badge">Ages 6-16</span>
+                  <span class="badge bg-light text-dark border">Beginner</span>
+                </div>
+                <h4 class="program-card-title text-dark">Intro to Piano & Keys</h4>
+                <div class="program-meta">
+                  <span><i class="bi bi-clock"></i> 30 mins</span>
+                  <span><i class="bi bi-calendar-event"></i> 1x / week</span>
+                  <span><i class="bi bi-person-workspace"></i> Julian Brooks</span>
+                </div>
+                <p class="text-sm">Reading sheet notes, key coordination, scale practice, basic musical rhythm, and
+                  initial tunes.</p>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="text-xs text-muted d-block">Monthly Fee</span>
+                    <strong class="text-primary">$90</strong>
+                  </div>
+                  <a href="music.html#instruments" class="btn btn-sm btn-custom btn-custom-primary">Enroll Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Age Group Pathways Matrix -->
+    <section class="py-5 bg-light border-top border-bottom">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="badge bg-primary px-3 py-2 mb-2 font-weight-bold"
+            style="font-family: var(--font-child)">AGE-GROUP MATRIX</span>
+          <h2 class="display-5 text-dark">Class Suitability by Age Bracket</h2>
+          <p class="lead text-muted mx-auto" style="max-width: 600px;">Every program is carefully structured to fit
+            children's muscle memory, lung capacity, and mental focus levels.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Ages 4-6 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card p-4 border-0 shadow-sm h-100 rounded-4 text-center bg-white">
+              <span class="badge bg-secondary mb-3 mx-auto px-3 py-2" style="font-family: var(--font-child)">AGES
+                4-6</span>
+              <h4 class="h5 text-dark mb-2">Little Movers</h4>
+              <p class="text-xs text-secondary mb-3">Focuses on building fine motor controls, simple balance
+                coordination, rhythm hearing, and initial confidence.</p>
+              <div class="text-xs text-primary font-weight-bold">Ballet Foundational &amp; Intro Keys</div>
+            </div>
+          </div>
+
+          <!-- Ages 7-9 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card p-4 border-0 shadow-sm h-100 rounded-4 text-center bg-white">
+              <span class="badge bg-primary mb-3 mx-auto px-3 py-2" style="font-family: var(--font-child)">AGES
+                7-9</span>
+              <h4 class="h5 text-dark mb-2">Young Creators</h4>
+              <p class="text-xs text-secondary mb-3">Focuses on basic musical key coordination, choreography recall,
+                vocal scales, and character play games.</p>
+              <div class="text-xs text-primary font-weight-bold">Ballet &amp; Hip-Hop &amp; Drama &amp; Choir</div>
+            </div>
+          </div>
+
+          <!-- Ages 10-12 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card p-4 border-0 shadow-sm h-100 rounded-4 text-center bg-white">
+              <span class="badge bg-primary mb-3 mx-auto px-3 py-2" style="font-family: var(--font-child)">AGES
+                10-12</span>
+              <h4 class="h5 text-dark mb-2">Rising Stars</h4>
+              <p class="text-xs text-secondary mb-3">Focuses on intermediate choreographies, vocal breathing support,
+                pitch alignment, and stage dialogue delivery.</p>
+              <div class="text-xs text-primary font-weight-bold">Ballet &amp; Hip-Hop &amp; Jazz &amp; Drama &amp; Piano
+              </div>
+            </div>
+          </div>
+
+          <!-- Ages 13-16 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card p-4 border-0 shadow-sm h-100 rounded-4 text-center bg-white">
+              <span class="badge bg-primary mb-3 mx-auto px-3 py-2" style="font-family: var(--font-child)">AGES
+                13-16</span>
+              <h4 class="h5 text-dark mb-2">Teen Elite</h4>
+              <p class="text-xs text-secondary mb-3">Focuses on advanced solo projects, pre-professional
+                ensembles,
+                audition prep, and public recitals for betterment .</p>
+              <div class="text-xs text-primary font-weight-bold">Ballet &amp; Hip-Hop &amp; Jazz &amp; Vocal &amp; Drama
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tuition Discounts & Policies -->
+    <section class="py-5 bg-white">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="badge bg-secondary px-3 py-2 mb-2 font-weight-bold"
+              style="font-family: var(--font-child)">TUITION &amp; SAVINGS</span>
+            <h2 class="display-6 mb-3 text-dark">Family Sibling Discount Plans</h2>
+            <p class="text-muted mb-4">We are dedicated to helping families nurture creative skills in all their
+              children. We provide automatic tuition discounts when enrolling multiple siblings in classes.</p>
+
+            <div class="d-flex flex-column gap-3 mb-4">
+              <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-percent text-primary fs-4"></i>
+                <div>
+                  <h5 class="h6 text-dark font-weight-bold mb-1">10% Sibling Discount</h5>
+                  <p class="text-xs text-secondary mb-0">Get 10% off total monthly tuition rates when enrolling 2
+                    children in any of our dance, drama, or music programs.</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-percent text-primary fs-4"></i>
+                <div>
+                  <h5 class="h6 text-dark font-weight-bold mb-1">15% Sibling Discount</h5>
+                  <p class="text-xs text-secondary mb-0">Get 15% off total monthly tuition rates when enrolling 3 or
+                    more children in any classes.</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-arrow-repeat text-primary fs-4"></i>
+                <div>
+                  <h5 class="h6 text-dark font-weight-bold mb-1">Flexible Makeup Class Policy</h5>
+                  <p class="text-xs text-secondary mb-0">Missed a class? Request a makeup session in a matching age
+                    group studio class directly from the parent portal.</p>
+                </div>
+              </div>
+            </div>
+            <a href="program-details.html#pricing" class="btn btn-custom btn-custom-primary">Open Tuition Calculator</a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card p-4 border shadow-sm rounded-4 bg-light">
+              <h4 class="h5 text-dark mb-4">Simple Registration Process</h4>
+              <div class="d-flex flex-column gap-4">
+                <div class="d-flex gap-3">
+                  <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                    style="width: 32px; height: 32px; min-width: 32px; font-weight: 700;">1</div>
+                  <div>
+                    <h5 class="h6 text-dark font-weight-bold mb-1">Create Parent Account</h5>
+                    <p class="text-xs text-secondary mb-0">Register your family profile and student names in our secure
+                      signup portal.</p>
+                  </div>
+                </div>
+                <div class="d-flex gap-3">
+                  <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                    style="width: 32px; height: 32px; min-width: 32px; font-weight: 700;">2</div>
+                  <div>
+                    <h5 class="h6 text-dark font-weight-bold mb-1">Select Core Classes</h5>
+                    <p class="text-xs text-secondary mb-0">Choose age-appropriate dance, vocal, or drama times that fit
+                      your weekly schedules.</p>
+                  </div>
+                </div>
+                <div class="d-flex gap-3">
+                  <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                    style="width: 32px; height: 32px; min-width: 32px; font-weight: 700;">3</div>
+                  <div>
+                    <h5 class="h6 text-dark font-weight-bold mb-1">Complete Student Profile</h5>
+                    <p class="text-xs text-secondary mb-0">Enter any health/allergy profiles and request trial sessions,
+                      ready for stage week check-ins.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom" role="contentinfo">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-3 col-md-6">
+          <h3 class="navbar-brand mb-3 d-flex align-items-center gap-2"><i class="bi bi-stars text-primary"></i> AURA
+            <span>ACADEMY</span>
+          </h3>
+          <p class="text-sm mb-4">Nurturing creative minds, artistic bodies, and confident souls. Aura Academy is a
+            premier children's dance, music, and theatre academy.</p>
+          <div class="footer-social-icons">
+            <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="footer-social-icon" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Programs</h4>
+          <ul class="footer-links">
+            <li><a href="program-details.html?type=ballet">Classical Ballet</a></li>
+            <li><a href="program-details.html?type=western">Western Jazz</a></li>
+            <li><a href="program-details.html?type=hiphop">Hip-Hop Street</a></li>
+            <li><a href="programs.html#drama">Acting & Theatre</a></li>
+            <li><a href="music.html">Vocal & Music Classes</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Parents Quicklinks</h4>
+          <ul class="footer-links">
+            <li><a href="program-details.html#schedule">Weekly Timetable</a></li>
+            <li><a href="program-details.html#pricing">Pricing Tiers</a></li>
+            <li><a href="signup.html">Book a Trial Class</a></li>
+            <li><a href="login.html">Parent Login Portal</a></li>
+            <li><a href="contact.html#faq">Safety FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="text-sm mb-3">Sign up to get performance notifications and student updates.</p>
+          <form class="newsletter-form mb-3">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Parent's email" aria-label="Email for newsletter"
+                required>
+              <button class="btn btn-custom-secondary" type="submit"><i class="bi bi-send-fill"></i></button>
+            </div>
+          </form>
+          <p class="text-sm mb-0"><i class="bi bi-geo-alt me-1 text-secondary"></i> 742 Stage Spotlight Blvd, Center
+            Stage, CA 90210</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-md-start text-center mb-3 mb-md-0">
+            <p class="mb-0">&copy; 2026 Aura Performing Arts Academy. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end text-center">
+            <a href="#" class="text-sm me-3 text-muted">Privacy Policy</a>
+            <a href="#" class="text-sm text-muted">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+
+</html>

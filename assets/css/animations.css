@@ -1,0 +1,109 @@
+/* CSS Keyframe Animations */
+
+/* Spotlight pulsing glow */
+@keyframes spotlightGlow {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(1) translate(0, 0);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.15) translate(10px, -10px);
+  }
+}
+
+.spotlight-glow-anim {
+  animation: spotlightGlow 8s ease-in-out infinite;
+}
+
+/* Floating animation for hero elements */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.float-anim {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Slide up entrance */
+@keyframes fadeUpEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up-entrance {
+  animation: fadeUpEntrance 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+/* Shimmer load effect */
+@keyframes shimmer {
+  0% {
+    background-position: -468px 0;
+  }
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.shimmer-bg {
+  animation: shimmer 1.5s linear infinite;
+  background: linear-gradient(to right, rgba(109, 40, 217, 0.05) 8%, rgba(109, 40, 217, 0.1) 18%, rgba(109, 40, 217, 0.05) 33%);
+  background-size: 800px 104px;
+  position: relative;
+}
+
+/* Success scale-in */
+@keyframes scaleIn {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.scale-in-anim {
+  animation: scaleIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Subtle pulse for critical highlights */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(236, 72, 153, 0);
+  }
+}
+
+.pulse-glow-anim {
+  animation: pulseGlow 2s infinite;
+}
+
+/* Hover scales and tilts */
+.hover-scale {
+  transition: var(--transition-smooth);
+}
+.hover-scale:hover {
+  transform: scale(1.03);
+}
+
+.hover-glow {
+  transition: var(--transition-smooth);
+}
+.hover-glow:hover {
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.25);
+}

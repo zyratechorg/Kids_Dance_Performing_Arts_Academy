@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a parent account at Aura Performing Arts Academy. Register student profiles, enroll in classes, and book introductory trials.">
+  <meta name="keywords" content="register dance class, sign up performing arts, kids ballet registration">
+  <meta name="author" content="Aura Academy">
+  <meta property="og:title" content="Aura Academy - Register Account">
+  <meta property="og:description" content="Join Aura Academy. Manage lessons, check student profiles, and track coordination development.">
+  <meta property="og:image" content="assets/images/hero/hero-bg-2.jpg">
+  
+  <title>Aura Academy - Create Parent Account</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  
+  <!-- Early Theme Toggler script -->
+  <script src="assets/js/theme-toggle.js"></script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%236D28D9' d='M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.829l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828l.645-1.937zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 2.31 5.252l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732l.258-.774z'/></svg>">
+</head>
+<body>
+  
+  <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+
+  <main id="main-content" class="d-flex align-items-center min-vh-100 py-5">
+
+    <div class="container">
+      <div class="row justify-content-center">
+        
+        <!-- Center Signup Form -->
+        <div class="col-lg-6" id="signupFormContainer">
+          <div class="glass-panel p-4 shadow-lg border-primary border-opacity-10">
+            <div class="text-center mb-4">
+              <div class="mb-3">
+                <a class="navbar-brand fs-3 font-weight-bold text-primary d-inline-flex align-items-center gap-2" href="index.html" style="font-family: var(--font-headings); font-weight: 700;"><i class="bi bi-stars text-primary"></i> AURA <span style="font-family: var(--font-child); color: var(--secondary);">ACADEMY</span></a>
+              </div>
+              <h2 class="h3 text-dark font-weight-bold">Create Parent Account</h2>
+              <p class="text-xs text-muted">Register to manage child profiles and lesson plans</p>
+            </div>
+
+            <!-- Form -->
+            <form id="academySignupForm">
+              
+              <!-- Parent Info -->
+              <div class="form-group-custom">
+                <label for="signupParentName" class="form-label-custom">Parent / Guardian Full Name:</label>
+                <input type="text" class="form-control form-control-custom" id="signupParentName" required placeholder="Jane Doe">
+              </div>
+
+              <div class="form-group-custom">
+                <label for="signupParentEmail" class="form-label-custom">Email Address:</label>
+                <input type="email" class="form-control form-control-custom" id="signupParentEmail" required placeholder="parent@example.com">
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 form-group-custom">
+                  <label for="signupPassword" class="form-label-custom">Create Password:</label>
+                  <input type="password" class="form-control form-control-custom" id="signupPassword" required minlength="6">
+                  <small class="text-xs text-muted">Minimum 6 characters</small>
+                </div>
+                <div class="col-md-6 form-group-custom">
+                  <label for="signupConfirmPassword" class="form-label-custom">Confirm Password:</label>
+                  <input type="password" class="form-control form-control-custom" id="signupConfirmPassword" required minlength="6">
+                </div>
+              </div>
+
+              <div class="form-group-custom">
+                <label for="signupPhone" class="form-label-custom">Mobile Phone Number:</label>
+                <input type="tel" class="form-control form-control-custom" id="signupPhone" required placeholder="+1 (555) 000-0000">
+              </div>
+
+              <!-- Student Profile Preview Details -->
+              <div class="row pt-2 border-top mt-3 g-3">
+                <div class="col-6 form-group-custom">
+                  <label for="studentAgeSelect" class="form-label-custom">Child Age Group:</label>
+                  <select class="form-select form-control-custom" id="studentAgeSelect" required>
+                    <option value="4-6">Toddler / Movers (Ages 4-6)</option>
+                    <option value="7-9" selected>Primary Creators (Ages 7-9)</option>
+                    <option value="10-12">Rising Stars (Ages 10-12)</option>
+                    <option value="13-16">Teen Elite (Ages 13-16)</option>
+                  </select>
+                </div>
+                <div class="col-6 form-group-custom">
+                  <label for="studentInterestSelect" class="form-label-custom">Primary Interest:</label>
+                  <select class="form-select form-control-custom" id="studentInterestSelect" required>
+                    <option value="ballet" selected>Classical Ballet</option>
+                    <option value="western">Western Jazz Pop</option>
+                    <option value="hiphop">Hip-Hop Street Beats</option>
+                    <option value="drama">Acting & Theatre</option>
+                    <option value="music">Vocal Music & Piano</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-check mb-4 mt-3">
+                <input class="form-check-input" type="checkbox" id="signupConsent" required>
+                <label class="form-check-label text-sm text-secondary" for="signupConsent">I agree to the safety codes, uniform policies, and child privacy rules of Aura Academy.</label>
+              </div>
+
+              <button type="submit" class="btn btn-custom btn-custom-primary w-100 py-3 mb-3">Create Account & Proceed</button>
+              
+              <div class="text-center">
+                <span class="text-sm text-secondary">Already have an account? <a href="login.html" class="text-primary font-weight-bold">Log In</a></span>
+              </div>
+            </form>
+
+            <!-- Success Onboard State -->
+            <div class="form-success-wrapper d-none text-center py-5">
+              <div class="text-success mb-3"><i class="bi bi-patch-check-fill fs-1"></i></div>
+              <h2 class="h3 text-dark font-weight-bold mb-2">Welcome to Aura Academy!</h2>
+              <p class="text-secondary text-sm mb-4">Your parent account has been successfully created. We have sent a welcome packet with scheduling guidelines and leotard uniforms information to your email.</p>
+              
+              <!-- Checklist -->
+              <div class="p-3 bg-light rounded-3 text-start mb-4 shadow-sm text-sm">
+                <h4 class="h6 text-primary font-weight-bold mb-3"><i class="bi bi-list-check"></i> Next Onboarding Steps:</h4>
+                <ol class="d-flex flex-column gap-2 mb-0">
+                  <li>Open your email and check for the **Welcome Package**.</li>
+                  <li>Schedule your child's free studio orientation session.</li>
+                  <li>Log in to the **Parent Portal** to view student progress reports.</li>
+                </ol>
+              </div>
+
+              <div class="row g-2 justify-content-center">
+                <div class="col-md-6">
+                  <a href="login.html" class="btn btn-custom btn-custom-primary w-100 py-3 mb-2"><i class="bi bi-shield-lock-fill"></i> Go to Portal Log In</a>
+                  <a href="index.html" class="btn btn-custom btn-custom-outline w-100 py-2">Back to Homepage</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+
+  <!-- Interactive Validation and Confirmation Switch -->
+  <script>
+    const signupForm = document.getElementById('academySignupForm');
+    if (signupForm) {
+      signupForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Check password matching
+        const pass = document.getElementById('signupPassword').value;
+        const confirmPass = document.getElementById('signupConfirmPassword').value;
+        
+        if (pass !== confirmPass) {
+          alert('Passwords do not match! Please check and try again.');
+          document.getElementById('signupConfirmPassword').focus();
+          return;
+        }
+
+        // Success state
+        const formEl = document.getElementById('academySignupForm');
+        const headerEl = document.getElementById('signupHeader');
+        const infoCol = document.getElementById('signupInfoColumn');
+        const successWrapper = document.querySelector('.form-success-wrapper');
+
+        if (formEl && successWrapper) {
+          formEl.classList.add('d-none');
+          if (headerEl) headerEl.classList.add('d-none');
+          successWrapper.classList.remove('d-none');
+          successWrapper.classList.add('scale-in-anim');
+          
+          // Set parent name in success body if possible
+          const parentNameInput = document.getElementById('signupParentName').value;
+          const successParentName = successWrapper.querySelector('.success-parent-name');
+          if (successParentName && parentNameInput) {
+            successParentName.innerText = parentNameInput.split(' ')[0];
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
