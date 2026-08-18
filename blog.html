@@ -40,11 +40,11 @@
             class="bi bi-stars text-primary"></i> AURA <span>ACADEMY</span></a>
 
         <div class="d-flex align-items-center gap-2 order-xl-last">
-          <button class="theme-toggle-btn" aria-label="Toggle dark/light theme">
+          <button class="theme-toggle-btn d-none d-md-flex" aria-label="Toggle dark/light theme">
             <i class="bi bi-moon-stars-fill"></i>
           </button>
-          <button class="rtl-toggle-btn" aria-label="Toggle RTL layout">RTL</button>
-          <a href="signup.html" class="btn btn-custom btn-custom-primary d-none d-sm-inline-flex">Sign Up</a>
+          <button class="rtl-toggle-btn d-none d-md-flex" aria-label="Toggle RTL layout">RTL</button>
+          <a href="signup.html" class="btn btn-custom btn-custom-primary d-none d-md-inline-flex">Sign Up</a>
 
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
             aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigationMenu">
@@ -71,8 +71,20 @@
             <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
             <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
-            <li class="nav-item ms-lg-3 mt-2 mt-lg-0 d-sm-none"><a href="signup.html"
-                class="btn btn-custom btn-custom-primary w-100">Sign Up</a></li>
+            <!-- Mobile-only controls (Theme, RTL, Signup) inside menu -->
+            <li class="nav-item d-md-none mt-3 pt-3 border-top border-secondary border-opacity-10">
+              <div class="d-flex gap-2">
+                <button class="theme-toggle-btn btn btn-custom btn-custom-outline w-50 py-2 justify-content-center"
+                  aria-label="Toggle dark/light theme">
+                  <i class="bi bi-moon-stars-fill me-2"></i> Theme
+                </button>
+                <button class="rtl-toggle-btn btn btn-custom-outline w-50 py-2 justify-content-center"
+                  aria-label="Toggle RTL layout">RTL</button>
+              </div>
+            </li>
+            <li class="nav-item d-md-none mt-2">
+              <a href="signup.html" class="btn btn-custom btn-custom-primary w-100 py-2">Sign Up</a>
+            </li>
           </ul>
         </div>
       </div>
@@ -109,9 +121,9 @@
                   <div class="blog-content">
                     <div class="blog-date">Ballet &bull; Aug 10, 2026</div>
                     <h3 class="blog-title"><a href="blog-details.html?id=blog-1" class="text-dark hover-text-primary">5
-                        Benefits of Ballet for Child Coordination</a></h3>
+                        extra Benefits of Ballet for Child</a></h3>
                     <p class="text-sm mb-3">Exploring how classical dance technique strengthens foot alignment, balance,
-                      and spatial memory in children ages 4 to 8.</p>
+                      and spatial memory in children ages 4 to 8 years.</p>
                     <a href="blog-details.html?id=blog-1" class="text-primary font-weight-bold text-sm">Read Article <i
                         class="bi bi-arrow-right"></i></a>
                   </div>
@@ -127,7 +139,7 @@
                   <div class="blog-content">
                     <div class="blog-date">Drama &bull; July 28, 2026</div>
                     <h3 class="blog-title"><a href="blog-details.html?id=blog-2"
-                        class="text-dark hover-text-primary">Confidence Games: Improvement at School</a></h3>
+                        class="text-dark hover-text-primary">Improvement at School for kids</a></h3>
                     <p class="text-sm mb-3">How theater games and quick-thinking improvisational workshops help kids
                       speak confidently in school reports and projects.</p>
                     <a href="blog-details.html?id=blog-2" class="text-primary font-weight-bold text-sm">Read Article <i
@@ -163,7 +175,7 @@
                   <div class="blog-content">
                     <div class="blog-date">Stage Prep &bull; July 02, 2026</div>
                     <h3 class="blog-title"><a href="blog-details.html?id=blog-4"
-                        class="text-dark hover-text-primary">Stage Fright: Overcoming Performance Anxiety</a></h3>
+                        class="text-dark hover-text-primary">Overcoming Performance Anxiety</a></h3>
                     <p class="text-sm mb-3">Helpful advice for parents on identifying spotlight anxiety in children and
                       how simple routines build physical and mental confidence.</p>
                     <a href="blog-details.html?id=blog-4" class="text-primary font-weight-bold text-sm">Read Article <i
@@ -181,9 +193,9 @@
                   <div class="blog-content">
                     <div class="blog-date">Nutrition &bull; June 20, 2026</div>
                     <h3 class="blog-title"><a href="blog-details.html?id=blog-5"
-                        class="text-dark hover-text-primary">Healthy Snack Ideas for Young Performers</a></h3>
+                        class="text-dark hover-text-primary">Easy & instant Healthy Snack ideas</a></h3>
                     <p class="text-sm mb-3">Easy food options designed for high-energy dance classes, vocal practices,
-                      and multiple-hour studio rehearsal blocks.</p>
+                      and multiple-hour studio rehearsal blocks for kids.</p>
                     <a href="blog-details.html?id=blog-5" class="text-primary font-weight-bold text-sm">Read Article <i
                         class="bi bi-arrow-right"></i></a>
                   </div>
@@ -263,7 +275,8 @@
       <div class="row g-5">
         <div class="col-lg-3 col-md-6">
           <h3 class="navbar-brand mb-3 d-flex align-items-center gap-2"><i class="bi bi-stars text-primary"></i> AURA
-            <span>ACADEMY</span></h3>
+            <span>ACADEMY</span>
+          </h3>
           <p class="text-sm mb-4">Nurturing creative minds, artistic bodies, and confident souls. Aura Academy is a
             premier children's dance, music, and theatre academy.</p>
           <div class="footer-social-icons">

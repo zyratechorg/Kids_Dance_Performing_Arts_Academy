@@ -30,15 +30,16 @@
       <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><i class="bi bi-stars text-primary"></i> AURA <span>ACADEMY</span></a>
       
       <div class="d-flex align-items-center gap-2 ms-auto">
-        <button class="theme-toggle-btn" aria-label="Toggle dark/light theme">
+        <button class="theme-toggle-btn d-none d-md-inline-flex" aria-label="Toggle dark/light theme">
           <i class="bi bi-moon-stars-fill"></i>
         </button>
-        <button class="rtl-toggle-btn" aria-label="Toggle RTL layout">RTL</button>
+        <button class="rtl-toggle-btn d-none d-md-inline-flex" aria-label="Toggle RTL layout">RTL</button>
         
         <!-- Profile Icon Dropdown -->
         <div class="dropdown">
-          <button class="btn btn-custom-outline p-2 border-0" id="portalProfileDropdown" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Parent Account Options" style="border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
-            <i class="bi bi-person-circle fs-4 text-primary"></i>
+          <button class="btn btn-custom-outline py-2 px-3 border-0 d-flex align-items-center gap-1" id="portalProfileDropdown" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Parent Account Options" style="border-radius: 20px; height: 40px;">
+            <i class="bi bi-person-circle fs-5 text-primary"></i>
+            <i class="bi bi-chevron-down text-secondary" style="font-size: 0.75rem;"></i>
           </button>
           <ul class="dropdown-menu dropdown-menu-end dropdown-menu-custom shadow border-0 p-2 text-xs" aria-labelledby="portalProfileDropdown" style="position: absolute; right: 0; left: auto; min-width: 180px;">
             <li class="px-3 py-2 text-muted">Signed in as<br><strong class="text-dark">sarah.jenkins@example.com</strong></li>
@@ -49,9 +50,9 @@
       </div>
     </div>
   </header>
-
+ 
   <main id="main-content" style="padding-top: 80px;">
-
+ 
     <!-- Outer container -->
     <div class="container py-5">
       
@@ -69,7 +70,6 @@
             <select class="form-select bg-light border-0 shadow-sm font-weight-bold" id="studentSelector" style="width: 200px;">
               <!-- Filled Dynamically -->
             </select>
-            <button id="portalLogoutBtn" class="btn btn-custom-outline py-2 px-3"><i class="bi bi-box-arrow-right"></i> Logout</button>
           </div>
         </div>
 
@@ -103,7 +103,7 @@
             
             <div class="row g-4">
               <!-- Billing ledger widget -->
-              <div class="col-md-7">
+              <div class="col-xl-7">
                 <div class="dashboard-widget bg-white h-100">
                   <h4 class="h5 text-dark mb-3 border-bottom pb-2"><i class="bi bi-credit-card-2-front-fill text-primary"></i> Fee Ledger</h4>
                   <div class="p-3 bg-light rounded-3 mb-3 shadow-inner text-center">
@@ -134,7 +134,7 @@
               </div>
 
               <!-- Referrals widget -->
-              <div class="col-md-5">
+              <div class="col-xl-5">
                 <div class="dashboard-widget bg-white h-100">
                   <h4 class="h5 text-dark mb-3 border-bottom pb-2"><i class="bi bi-gift-fill text-secondary"></i> Referrals Program</h4>
                   <p class="text-xs text-secondary">Invite friends. You receive a <strong class="text-primary">$50 tuition reduction</strong> credit for each sibling signup.</p>

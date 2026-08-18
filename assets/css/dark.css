@@ -171,10 +171,17 @@
   color: var(--text-primary) !important;
 }
 [data-theme="dark"] table, 
+[data-theme="dark"] .table, 
 [data-theme="dark"] th, 
 [data-theme="dark"] td {
   color: var(--text-primary) !important;
   border-color: var(--border-color) !important;
+  background-color: transparent !important;
+  --bs-table-bg: transparent !important;
+  --bs-table-color: var(--text-primary) !important;
+}
+[data-theme="dark"] .badge.text-dark {
+  color: #1E1B2E !important; /* Retain dark text on warning/yellow badges for readability */
 }
 [data-theme="dark"] .table-hover tbody tr:hover {
   background-color: rgba(255, 255, 255, 0.05) !important;
@@ -208,3 +215,45 @@
   border-top-color: rgba(255, 255, 255, 0.08) !important;
   color: #94A3B8 !important;
 }
+
+/* Hero Section Dark Theme Custom Enhancements */
+[data-theme="dark"] .hero-section {
+  background: linear-gradient(135deg, rgba(15, 10, 26, 0.9) 0%, rgba(139, 92, 246, 0.22) 50%, rgba(15, 10, 26, 0.95) 100%), url('../images/hero/hero-bg.jpg') no-repeat center center/cover !important;
+}
+
+[data-theme="dark"] .hero-alt {
+  background: linear-gradient(135deg, rgba(15, 10, 26, 0.9) 0%, rgba(139, 92, 246, 0.22) 50%, rgba(15, 10, 26, 0.95) 100%), url('../images/hero/hero-bg-2.jpg') no-repeat center center/cover !important;
+}
+
+[data-theme="dark"] .hero-subtitle {
+  color: #E2E8F0 !important; /* Premium light slate for readability */
+}
+
+[data-theme="dark"] .hero-title .text-secondary {
+  color: var(--secondary) !important; /* Keep the pink highlight 'Stage' text-secondary accent vibrant */
+}
+
+[data-theme="dark"] .hero-spotlight {
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.45) 0%, rgba(244, 114, 182, 0.25) 50%, transparent 75%) !important;
+  width: 500px !important;
+  height: 500px !important;
+  filter: blur(50px) !important;
+}
+
+[data-theme="dark"] .hero-glass-card {
+  background: rgba(30, 22, 48, 0.82) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5) !important;
+}
+
+[data-theme="dark"] .back-to-top-btn {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4) !important;
+}
+[data-theme="dark"] .back-to-top-btn:hover {
+  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.3) !important;
+}
+
+[data-theme="dark"] .form-select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23f8fafc' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+

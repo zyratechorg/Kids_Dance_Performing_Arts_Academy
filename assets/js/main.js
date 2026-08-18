@@ -241,4 +241,48 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // Dynamic Back to Top Button
+  const backToTopBtn = document.createElement('button');
+  backToTopBtn.id = 'back-to-top';
+  backToTopBtn.className = 'back-to-top-btn';
+  backToTopBtn.setAttribute('aria-label', 'Back to top');
+  backToTopBtn.innerHTML = '<i class="bi bi-arrow-up"></i>';
+  document.body.appendChild(backToTopBtn);
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.add('show');
+    } else {
+      backToTopBtn.classList.remove('show');
+    }
+  });
+
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+
+  // Global Password Visibility Toggle
+  const toggleBtns = document.querySelectorAll('.toggle-password-btn');
+  toggleBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const container = btn.closest('.password-toggle-container');
+      if (container) {
+        const input = container.querySelector('input');
+        const icon = btn.querySelector('i');
+        if (input && icon) {
+          if (input.type === 'password') {
+            input.type = 'text';
+            icon.className = 'bi bi-eye-slash';
+          } else {
+            input.type = 'password';
+            icon.className = 'bi bi-eye';
+          }
+        }
+      }
+    });
+  });
 });

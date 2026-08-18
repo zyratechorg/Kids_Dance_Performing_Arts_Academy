@@ -261,6 +261,8 @@ a:hover {
   font-size: 1.2rem;
   margin-bottom: 32px;
   max-width: 600px;
+  color: #334155; /* Slate 700 - excellent contrast and legibility in light mode */
+  line-height: 1.65;
 }
 .hero-spotlight {
   position: absolute;
@@ -271,6 +273,21 @@ a:hover {
   background: radial-gradient(circle, rgba(245, 158, 11, 0.2) 0%, transparent 70%);
   filter: blur(20px);
   pointer-events: none;
+}
+.hero-glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 20px 50px rgba(109, 40, 217, 0.07);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: var(--border-radius-lg);
+  padding: 30px 24px;
+  margin-bottom: 24px;
+}
+@media (min-width: 768px) {
+  .hero-glass-card {
+    padding: 45px 50px;
+  }
 }
 
 /* Program Cards */
@@ -1165,8 +1182,19 @@ a:hover {
 [dir="rtl"] body {
   text-align: right;
 }
-[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6, [dir="rtl"] p, [dir="rtl"] li {
-  text-align: right;
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6,
+[dir="rtl"] p,
+[dir="rtl"] li,
+[dir="rtl"] .btn,
+[dir="rtl"] input,
+[dir="rtl"] textarea {
+  direction: ltr;
+  text-align: inherit;
 }
 [dir="rtl"] .navbar-brand {
   margin-right: 0;
@@ -1193,10 +1221,20 @@ a:hover {
   margin-right: 0.255em;
   margin-left: 0;
 }
-[dir="rtl"] .text-start {
+[dir="rtl"] .text-start,
+[dir="rtl"] .text-sm-start,
+[dir="rtl"] .text-md-start,
+[dir="rtl"] .text-lg-start,
+[dir="rtl"] .text-xl-start,
+[dir="rtl"] .text-xxl-start {
   text-align: right !important;
 }
-[dir="rtl"] .text-end {
+[dir="rtl"] .text-end,
+[dir="rtl"] .text-sm-end,
+[dir="rtl"] .text-md-end,
+[dir="rtl"] .text-lg-end,
+[dir="rtl"] .text-xl-end,
+[dir="rtl"] .text-xxl-end {
   text-align: left !important;
 }
 [dir="rtl"] .float-end {
@@ -1204,6 +1242,15 @@ a:hover {
 }
 [dir="rtl"] .float-start {
   float: right !important;
+}
+[dir="rtl"] .form-select {
+  background-position: left 0.75rem center !important;
+  padding-left: 2.25rem !important;
+  padding-right: 0.75rem !important;
+}
+[dir="rtl"] .accordion-custom-header span {
+  direction: ltr !important;
+  display: inline-block !important;
 }
 [dir="rtl"] .bi[class*="-right"] {
   transform: scaleX(-1);
@@ -1229,15 +1276,52 @@ a:hover {
   margin-right: 1rem !important;
   margin-left: 0 !important;
 }
-[dir="rtl"] .timeline-item {
-  border-right: 2px solid var(--primary);
-  border-left: none;
-  padding-right: 20px;
-  padding-left: 0;
+/* RTL Timeline Layout Mirroring */
+[dir="rtl"] .timeline-item.left {
+  left: auto !important;
+  right: 0 !important;
+  text-align: left;
 }
-[dir="rtl"] .timeline-item::after {
-  right: -9px;
-  left: auto;
+[dir="rtl"] .timeline-item.right {
+  left: auto !important;
+  right: 50% !important;
+  text-align: right;
+}
+[dir="rtl"] .timeline-item.left .timeline-dot {
+  left: -10px !important;
+  right: auto !important;
+}
+[dir="rtl"] .timeline-item.right .timeline-dot {
+  right: -10px !important;
+  left: auto !important;
+}
+
+@media (max-width: 767px) {
+  [dir="rtl"] .timeline-container::before {
+    right: 20px !important;
+    left: auto !important;
+  }
+  [dir="rtl"] .timeline-item {
+    left: auto !important;
+    right: 0 !important;
+    padding-right: 45px !important;
+    padding-left: 15px !important;
+    text-align: right !important;
+  }
+  [dir="rtl"] .timeline-item.left {
+    left: auto !important;
+    right: 0 !important;
+    text-align: right !important;
+  }
+  [dir="rtl"] .timeline-item.right {
+    left: auto !important;
+    right: 0 !important;
+    text-align: right !important;
+  }
+  [dir="rtl"] .timeline-dot {
+    right: 10px !important;
+    left: auto !important;
+  }
 }
 
 /* Parent Dashboard Sidebar Menu */
@@ -1284,6 +1368,16 @@ a:hover {
 .dashboard-sidebar .nav-pills .nav-link.active:hover {
   color: white;
 }
+[dir="rtl"] .dashboard-sidebar {
+  direction: rtl !important;
+}
+[dir="rtl"] .dashboard-sidebar li {
+  direction: rtl !important;
+}
+[dir="rtl"] .dashboard-sidebar .nav-pills .nav-link {
+  direction: rtl !important;
+  text-align: right !important;
+}
 [dir="rtl"] .dashboard-sidebar .sidebar-heading {
   padding-left: 0;
   padding-right: 0.5rem;
@@ -1292,5 +1386,63 @@ a:hover {
   margin-left: 0.5rem !important;
   margin-right: 0 !important;
 }
+
+/* Back to Top Button */
+.back-to-top-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 50px;
+  height: 50px;
+  background-color: var(--primary);
+  color: #FFFFFF !important;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 4px 14px rgba(109, 40, 217, 0.3);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background-color 0.3s ease;
+}
+
+.back-to-top-btn:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(109, 40, 217, 0.4);
+}
+
+.back-to-top-btn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+[dir="rtl"] .back-to-top-btn {
+  right: auto !important;
+  left: 25px !important;
+}
+
+/* Password Toggle Field and RTL overrides */
+.password-toggle-container input {
+  padding-right: 48px !important;
+}
+[dir="rtl"] .password-toggle-container input {
+  padding-right: 16px !important;
+  padding-left: 48px !important;
+}
+
+/* Prevent hover text invisibility for outline toggle buttons in mobile menu dropdown */
+.btn-custom-outline.theme-toggle-btn:hover,
+.btn-custom-outline.rtl-toggle-btn:hover {
+  background-color: var(--primary) !important;
+  color: #FFFFFF !important;
+}
+
 
 
