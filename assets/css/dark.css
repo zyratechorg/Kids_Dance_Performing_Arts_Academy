@@ -183,6 +183,10 @@
 [data-theme="dark"] .badge.text-dark {
   color: #1E1B2E !important; /* Retain dark text on warning/yellow badges for readability */
 }
+[data-theme="dark"] .badge.bg-light.text-dark,
+[data-theme="dark"] .badge.bg-white.text-dark {
+  color: var(--text-primary) !important;
+}
 [data-theme="dark"] .table-hover tbody tr:hover {
   background-color: rgba(255, 255, 255, 0.05) !important;
   color: var(--text-primary) !important;

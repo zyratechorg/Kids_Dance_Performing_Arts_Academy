@@ -1190,6 +1190,7 @@ a:hover {
 [dir="rtl"] h6,
 [dir="rtl"] p,
 [dir="rtl"] li,
+[dir="rtl"] label,
 [dir="rtl"] .btn,
 [dir="rtl"] input,
 [dir="rtl"] textarea {
@@ -1199,6 +1200,7 @@ a:hover {
 [dir="rtl"] .navbar-brand {
   margin-right: 0;
   margin-left: 2rem;
+  direction: rtl !important;
 }
 [dir="rtl"] .ms-auto {
   margin-right: auto !important;
@@ -1435,6 +1437,23 @@ a:hover {
 [dir="rtl"] .password-toggle-container input {
   padding-right: 16px !important;
   padding-left: 48px !important;
+}
+[dir="rtl"] .password-toggle-container .toggle-password-btn {
+  left: 0 !important;
+  right: auto !important;
+  margin-left: 1rem !important;
+  margin-right: 0 !important;
+}
+
+[dir="rtl"] .form-check {
+  padding-left: 0 !important;
+  padding-right: 1.5em !important;
+  text-align: right !important;
+}
+[dir="rtl"] .form-check .form-check-input {
+  float: right !important;
+  margin-left: 0 !important;
+  margin-right: -1.5em !important;
 }
 
 /* Prevent hover text invisibility for outline toggle buttons in mobile menu dropdown */
